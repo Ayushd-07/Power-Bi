@@ -195,7 +195,7 @@ A built-in professional theme can be applied from **View → Themes**. After app
 
 Watch this video for a walkthrough of the **Superstore Sales Dashboard**, including the dashboard layout, key performance indicators, sales by category, profit by region, and the Order Details page.
 
-**▶️ [Watch the Superstore Sales Dashboard Project Overview](https://drive.google.com/drive/folders/1Ft32rP0E23pXjXehZTHOQyGM7CYn3wol)**
+**▶️ [Watch the Superstore Sales Dashboard Project Overview](https://drive.google.com/file/d/1YsJHJL0aoy3plxUAnTMP8ol6C1fmyLsj/view?usp=sharing)**
 ---
 
 ## 📁 Project Structure
